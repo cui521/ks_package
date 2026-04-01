@@ -1,0 +1,213 @@
+.action-panel {
+  background: linear-gradient(180deg, rgba(255, 248, 237, 0.94), rgba(247, 231, 207, 0.92));
+}
+
+.query-mode-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+  border: 1px solid rgba(83, 60, 37, 0.12);
+  background: rgba(255, 249, 239, 0.82);
+}
+
+.query-mode-badge.online {
+  color: #355e14;
+  background: rgba(228, 241, 203, 0.9);
+}
+
+.query-mode-badge.offline {
+  color: var(--danger);
+  background: rgba(246, 210, 203, 0.92);
+}
+
+.query-grid {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.9fr) minmax(320px, 1.2fr) minmax(260px, 0.7fr);
+  gap: 16px;
+}
+
+.field-label {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.field-wide {
+  grid-column: span 1;
+}
+
+.query-input,
+.query-textarea {
+  width: 100%;
+  border: 1px solid rgba(83, 60, 37, 0.14);
+  border-radius: 18px;
+  background: rgba(255, 252, 247, 0.96);
+  color: var(--ink);
+  font: inherit;
+  padding: 14px 16px;
+  outline: none;
+  transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+}
+
+.query-input:focus,
+.query-textarea:focus {
+  border-color: rgba(181, 86, 47, 0.45);
+  box-shadow: 0 0 0 4px rgba(181, 86, 47, 0.08);
+  transform: translateY(-1px);
+}
+
+.query-textarea {
+  min-height: 172px;
+  resize: vertical;
+  line-height: 1.65;
+}
+
+.query-side {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 14px 16px;
+  border-radius: 20px;
+  background: rgba(255, 250, 241, 0.8);
+  border: 1px dashed rgba(83, 60, 37, 0.14);
+}
+
+.field-check {
+  display: flex;
+  align-items: start;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--ink);
+}
+
+.field-check input {
+  margin-top: 2px;
+}
+
+.hidden-input {
+  display: none;
+}
+
+.query-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.action-btn {
+  appearance: none;
+  border: 0;
+  border-radius: 14px;
+  padding: 12px 16px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  color: #fff8ef;
+  background: linear-gradient(135deg, #b5562f, #8d341b);
+  box-shadow: 0 12px 24px rgba(141, 52, 27, 0.16);
+  transition: transform 160ms ease, box-shadow 160ms ease, opacity 160ms ease;
+}
+
+.action-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 14px 28px rgba(141, 52, 27, 0.2);
+}
+
+.action-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.action-btn-secondary {
+  color: var(--ink);
+  background: rgba(255, 251, 244, 0.96);
+  border: 1px solid rgba(83, 60, 37, 0.12);
+  box-shadow: none;
+}
+
+.query-help {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.query-status {
+  margin-top: 16px;
+  padding: 16px 18px;
+  border-radius: 18px;
+  background: rgba(255, 251, 244, 0.84);
+  border: 1px solid rgba(83, 60, 37, 0.08);
+  color: var(--ink);
+}
+
+.query-status.info {
+  background: rgba(255, 251, 244, 0.9);
+}
+
+.query-status.running {
+  background: rgba(244, 236, 214, 0.96);
+  border-color: rgba(181, 86, 47, 0.14);
+}
+
+.query-status.success {
+  background: rgba(232, 241, 219, 0.96);
+  border-color: rgba(123, 138, 60, 0.2);
+}
+
+.query-status.error {
+  background: rgba(250, 228, 224, 0.96);
+  border-color: rgba(184, 71, 58, 0.2);
+}
+
+.query-status:empty {
+  display: none;
+}
+
+.query-status-title {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.query-status-meta {
+  margin-top: 8px;
+  color: var(--muted);
+  line-height: 1.7;
+  word-break: break-word;
+}
+
+.query-error {
+  margin: 12px 0 0;
+  padding: 12px;
+  border-radius: 14px;
+  background: rgba(255, 247, 245, 0.82);
+  color: #7f2d22;
+  overflow: auto;
+  white-space: pre-wrap;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+@media (max-width: 1180px) {
+  .query-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 540px) {
+  .query-actions {
+    flex-direction: column;
+  }
+
+  .action-btn {
+    width: 100%;
+  }
+}

@@ -1,0 +1,145 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>达人分销买家画像 x 达人匹配报告</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="query.css">
+    <link rel="stylesheet" href="compact-ui.css">
+    <link rel="stylesheet" href="store-gmv-highlight.css">
+  </head>
+  <body class="hide-buyer-insights">
+    <div class="page-shell">
+      <div class="ambient ambient-a"></div>
+      <div class="ambient ambient-b"></div>
+      <header class="hero reveal">
+        <div class="hero-copy">
+          <p class="eyebrow">静态网页报告</p>
+          <h1 id="report-title">达人分销买家画像 x 达人匹配报告</h1>
+          <p class="hero-summary" id="hero-summary"></p>
+          <div class="hero-meta" id="hero-meta"></div>
+        </div>
+        <div class="hero-highlight" id="hero-highlight"></div>
+      </header>
+
+      <main class="dashboard">
+        <section class="section reveal">
+          <div class="panel action-panel">
+            <div class="section-head">
+              <div>
+                <h2>输入 ID 查询</h2>
+                <p>支持单个输入、批量粘贴，也支持导入 txt / csv 文件。</p>
+              </div>
+              <div class="query-mode-badge" id="query-mode-badge">静态模式</div>
+            </div>
+
+            <div class="query-grid">
+              <label class="field-label">
+                <span>单个达人 ID</span>
+                <input id="single-id-input" class="query-input" type="text" placeholder="例如：433017119">
+              </label>
+
+              <label class="field-label field-wide">
+                <span>批量 ID</span>
+                <textarea id="batch-ids-input" class="query-textarea" rows="6" placeholder="一行一个 ID，或用空格、逗号分隔"></textarea>
+              </label>
+
+              <div class="query-side">
+                <label class="field-check">
+                  <input id="ignore-valid-input" type="checkbox" checked>
+                  <span>优先复用已抓过的有效数据</span>
+                </label>
+
+                <input id="batch-file-input" class="hidden-input" type="file" accept=".txt,.csv,.tsv,text/plain">
+
+                <div class="query-actions">
+                  <button id="import-file-btn" class="action-btn action-btn-secondary" type="button">导入 txt/csv</button>
+                  <button id="use-current-ids-btn" class="action-btn action-btn-secondary" type="button">使用当前榜单</button>
+                  <button id="run-query-btn" class="action-btn" type="button">开始查询</button>
+                </div>
+
+                <div class="query-help">
+                  输入支持：一行一个 ID，或空格、英文逗号、中文逗号分隔。
+                </div>
+              </div>
+            </div>
+
+            <div class="query-status" id="query-status"></div>
+          </div>
+        </section>
+
+        <section class="section reveal buyer-data-section">
+          <div class="section-head">
+            <h2>核心指标</h2>
+            <p>先把这波买家画像的成交结构看清楚。</p>
+          </div>
+          <div class="metric-grid" id="metric-grid"></div>
+        </section>
+
+        <section class="section section-split strategy-only reveal">
+          <div class="panel panel-primary buyer-data-panel">
+            <div class="section-head section-head-tight">
+              <h2>买家画像</h2>
+              <p>当前最重要的人群、价格带和地域信号。</p>
+            </div>
+            <div class="profile-grid" id="profile-grid"></div>
+            <div class="traffic-card" id="traffic-card"></div>
+          </div>
+
+          <div class="panel panel-accent">
+            <div class="section-head section-head-tight">
+              <h2>执行建议</h2>
+              <p>按现在这版“达人分销”画像给的首轮动作。</p>
+            </div>
+            <div class="strategy-copy" id="strategy-copy"></div>
+            <div class="city-cluster buyer-data-block">
+              <div class="city-cluster-head">
+                <span>重点城市</span>
+                <span id="city-note"></span>
+              </div>
+              <div class="chip-wrap" id="city-chips"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section reveal">
+          <div class="section-head ranking-head">
+            <div>
+              <h2>优先达人排行</h2>
+              <p>优先看适配度高、短视频不空白、价格带吻合的达人。</p>
+            </div>
+            <div class="filter-group" id="filter-group">
+              <button class="filter-btn active" data-filter="all">全部</button>
+              <button class="filter-btn" data-filter="S">S级</button>
+              <button class="filter-btn" data-filter="A">A级</button>
+            </div>
+          </div>
+
+          <div class="ranking-layout">
+            <div class="ranking-list" id="ranking-list"></div>
+            <aside class="detail-panel" id="detail-panel"></aside>
+          </div>
+        </section>
+
+        <section class="section reveal">
+          <div class="section-head">
+            <h2>谨慎投放</h2>
+            <p>这些达人不是不能测，而是这轮不该排在前面。</p>
+          </div>
+          <div class="low-priority-list" id="low-priority-list"></div>
+        </section>
+      </main>
+    </div>
+
+    <script src="report-data.js"></script>
+    <script src="app.js"></script>
+    <script src="compact-ui.js"></script>
+    <script src="store-gmv-highlight.js"></script>
+  </body>
+</html>
+
+
+
+
+

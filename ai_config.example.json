@@ -1,0 +1,7 @@
+{
+  "enabled": false,
+  "api_key": "your_api_key_here",
+  "base_url": "https://api.openai.com/v1",
+  "model": "gpt-5.4",
+  "timeout_seconds": 90
+}

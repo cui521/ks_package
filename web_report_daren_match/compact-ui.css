@@ -1,0 +1,213 @@
+.section-split {
+  gap: 14px;
+}
+
+.section-split .panel {
+  padding: 18px 20px;
+}
+
+.section-split .section-head-tight {
+  margin-bottom: 12px;
+}
+
+.profile-grid.profile-grid-compact {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.profile-card.compact-ui {
+  min-height: 0;
+  padding: 14px;
+}
+
+.profile-kicker {
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.profile-main.tight {
+  margin-top: 8px;
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.profile-note {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.traffic-card.traffic-card-compact {
+  margin-top: 12px;
+  padding: 14px 16px;
+}
+
+.traffic-topline {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 12px;
+}
+
+.traffic-title {
+  margin-top: 4px;
+  font-size: 18px;
+  font-weight: 800;
+  color: var(--accent-strong);
+}
+
+.traffic-ratio {
+  flex: 0 0 auto;
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--accent-strong);
+  line-height: 1;
+}
+
+.traffic-card-compact .traffic-bars {
+  margin-top: 12px;
+}
+
+.traffic-card-compact .traffic-row {
+  grid-template-columns: 68px minmax(0, 1fr) 58px;
+  font-size: 13px;
+}
+
+.compact-chip-wrap {
+  margin-top: 12px;
+}
+
+.strategy-copy.strategy-copy-compact {
+  white-space: normal;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.strategy-compact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.strategy-compact-card {
+  padding: 14px;
+  border-radius: 16px;
+  border: 1px solid rgba(83, 60, 37, 0.08);
+  background: rgba(255, 251, 245, 0.92);
+}
+
+.strategy-card-label {
+  color: var(--muted);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.strategy-card-title {
+  margin-top: 8px;
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.strategy-card-copy {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.fold-card {
+  margin-top: 12px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  border: 1px solid rgba(83, 60, 37, 0.08);
+  background: rgba(255, 251, 245, 0.92);
+}
+
+.fold-card summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.fold-card summary::-webkit-details-marker {
+  display: none;
+}
+
+.fold-card summary::after {
+  content: "展开";
+  margin-left: 10px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.fold-card[open] summary::after {
+  content: "收起";
+}
+
+.strategy-full {
+  margin-top: 12px;
+  color: var(--ink);
+  line-height: 1.8;
+  font-size: 14px;
+  white-space: pre-line;
+}
+
+.city-cluster.city-cluster-compact {
+  margin-top: 14px;
+  padding-top: 14px;
+}
+
+.city-cluster.city-cluster-compact .city-cluster-head {
+  font-size: 13px;
+}
+
+.chip-fold {
+  display: block;
+  width: 100%;
+}
+
+.chip-more {
+  cursor: pointer;
+  list-style: none;
+}
+
+.chip-more::-webkit-details-marker {
+  display: none;
+}
+
+.chip-wrap-nested {
+  margin-top: 10px;
+}
+
+.strategy-copy-compact + .city-cluster .chip-wrap {
+  margin-top: 10px;
+}
+
+@media (max-width: 1180px) {
+  .profile-grid.profile-grid-compact {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 760px) {
+  .strategy-compact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .traffic-topline {
+    flex-direction: column;
+    align-items: start;
+  }
+}
+
+@media (max-width: 540px) {
+  .profile-grid.profile-grid-compact {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,102 @@
+﻿.hero-highlight.has-store-gmv {
+  background: linear-gradient(180deg, rgba(255, 246, 229, 0.94), rgba(247, 224, 188, 0.94));
+  border-color: rgba(181, 86, 47, 0.26);
+}
+
+.chip.chip-strong,
+.mini-chip.chip-strong {
+  background: linear-gradient(180deg, rgba(255, 243, 227, 0.96), rgba(247, 221, 188, 0.96));
+  border-color: rgba(181, 86, 47, 0.24);
+  color: var(--accent-strong);
+  font-weight: 700;
+}
+
+.rank-badge-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.store-gmv-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: rgba(181, 86, 47, 0.14);
+  color: var(--accent-strong);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.rank-card.has-store-gmv,
+.low-card.has-store-gmv {
+  border-color: rgba(181, 86, 47, 0.22);
+  background: linear-gradient(180deg, rgba(255, 251, 244, 0.94), rgba(249, 236, 214, 0.94));
+}
+
+.mini-stat.highlight,
+.detail-stat.highlight {
+  background: linear-gradient(180deg, rgba(255, 243, 227, 0.96), rgba(247, 221, 188, 0.96));
+  border-color: rgba(181, 86, 47, 0.22);
+}
+
+.detail-banner {
+  margin: 18px 0 2px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgba(255, 243, 227, 0.96), rgba(247, 221, 188, 0.96));
+  border: 1px solid rgba(181, 86, 47, 0.24);
+  color: var(--accent-strong);
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+@media (max-width: 760px) {
+  .rank-badge-stack {
+    align-items: flex-start;
+  }
+}
+
+.highlight-score {
+  flex-wrap: wrap;
+}
+
+.detail-score {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.query-count-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 12px;
+  border-radius: 999px;
+  background: rgba(83, 60, 37, 0.08);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.hero-query-count,
+.detail-query-count,
+.ranking-query-count {
+  align-self: flex-end;
+}
+
+@media (max-width: 760px) {
+  .detail-score {
+    align-items: flex-start;
+  }
+
+  .hero-query-count,
+  .detail-query-count,
+  .ranking-query-count {
+    align-self: flex-start;
+  }
+}
